@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'call_us' => 'Call us',
+    'open' => 'Open chat',
+    'chat_with_us' => 'Chat with us',
+    'header' => 'NP Dental — Ask us anything',
+    'reset' => 'Start a new conversation',
+    'close' => 'Close chat',
+    'intro' => 'Before we start, please share your details so our team can follow up if needed.',
+    'name' => 'Your name',
+    'name_ph' => 'John Smith',
+    'phone' => 'Phone number',
+    'phone_ph' => '+30 69X XXX XXXX',
+    'email' => 'Email',
+    'optional' => '(optional)',
+    'email_ph' => 'john@example.com',
+    'start' => 'Start Chat',
+    'input_ph' => 'Type your question…',
+    'send' => 'Send',
+    'welcome' => "Hello! I'm the NP Dental assistant. How can I help you today?",
+    'whatsapp' => 'Contact us on WhatsApp',
+    'err_name' => 'Please enter your name.',
+    'err_phone' => 'Please enter your phone number.',
+    'err_email' => 'Please enter a valid email address.',
+    'err_generic' => 'Sorry, something went wrong.',
+    'err_connect' => "Sorry, I'm having trouble connecting. Please try again shortly.",
+];
