@@ -12,6 +12,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Production: TLS ends at the nginx reverse proxy (192.168.99.200),
+        // which forwards plain HTTP to Apache. Trust its X-Forwarded-* headers
+        // so URLs, canonicals, hreflang and the sitemap come out as https.
+        $middleware->trustProxies(at: '192.168.99.200');
+
         $middleware->web(append: [
             \App\Http\Middleware\SetLocale::class,
         ]);
